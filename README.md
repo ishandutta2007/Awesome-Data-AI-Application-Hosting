@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Databricks Lakehouse Apps](https://databricks.com)**  
-
-  Serverless Data & AI application hosting natively integrated inside Databricks, supporting Streamlit, Gradio, Dash, Reflex, and Node.js apps with Unity Catalog governance and OAuth security.
-
-
-
-- **[Hugging Face Spaces](https://huggingface.co)**  
-
-  The premier cloud hosting platform for interactive ML demos and AI applications built with Gradio, Streamlit, Docker, or static HTML/JS on managed CPU and GPU hardware.
-
-
-
-- **[Streamlit Community Cloud & Snowflake Streamlit](https://streamlit.io)**  
-
-  Managed cloud hosting for deploying Git-backed Python data apps with one click or running governed Streamlit apps directly inside Snowflake compute warehouses.
-
-
-
-- **[Posit Connect](https://posit.co)**  
-
-  Enterprise publishing and hosting platform for R and Python data products—supporting Shiny, Streamlit, Dash, Bokeh, Quarto reports, FastAPI endpoints, and scheduled jobs.
-
-
-
-- **[Hex](https://hex.tech)**  
-
-  Collaborative analytics workspace enabling teams to build chained SQL and Python notebooks and publish them instantly as interactive, governed data web applications.
-
-
-
-- **[Plotly Dash Enterprise](https://plotly.com)**  
-
-  Commercial Kubernetes-native hosting platform for scaling mission-critical Python data apps with Snapshot Engine reporting, GPU acceleration, and enterprise SSO/RBAC.
-
-
-
-- **[Retool](https://retool.com)**  
-
-  Developer-first internal tool and AI app hosting platform connecting SQL warehouses, vector databases, and LLM APIs to drag-and-drop React interfaces.
-
-
-
-- **[Sigma Computing](https://sigmacomputing.com)**  
-
-  Cloud-native spreadsheet-interface BI and data app platform allowing business and data teams to build interactive write-back workflows atop live cloud warehouses.
-
-
-
-- **[Omni](https://omni.co)**  
-
-  Modern cloud business intelligence and embedded data application platform combining governed semantic modeling with ad-hoc spreadsheet exploration.
-
-
-
-- **[Modal](https://modal.com)**  
-
-  Serverless cloud compute platform allowing AI engineers to deploy custom Gradio, Streamlit, FastAPI, and GPU-backed web endpoints directly from Python decorators.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Databricks Lakehouse Apps](https://databricks.com)** | Serverless Data & AI application hosting natively integrated inside Databricks, supporting Streamlit, Gradio, Dash, Reflex, and Node.js apps with Unity Catalog governance and OAuth security. | Premium tier starts at **$0.07/DBU** (AI/Model Serving), **$0.15/DBU** (Jobs), **$0.22/DBU** (SQL) | **14-day free trial** (~$400 credits; cloud VM/storage billed separately); Free/Community Edition for non-commercial learning | **$190B valuation** (2026) |
+| **[Streamlit Community Cloud & Snowflake Streamlit](https://streamlit.io)** | Managed cloud hosting for deploying Git-backed Python data apps with one click or running governed Streamlit apps directly inside Snowflake compute warehouses. | Snowflake Standard starts at **~$2.00/credit** (AWS US East) for compute; no per-user Streamlit fee | **30-day free trial** with **$400 credits** (expires at 30 days or credit exhaustion; no permanent free tier on Snowflake; Community Cloud is free for public GitHub apps) | **~$100B–$105B market cap** (Snowflake) |
+| **[Modal](https://modal.com)** | Serverless cloud compute platform allowing AI engineers to deploy custom Gradio, Streamlit, FastAPI, and GPU-backed web endpoints directly from Python decorators. | Pay-per-second compute; **Team tier starts at $250/mo** (+ compute, includes $100/mo credits) | **Starter ($0/mo forever)**: **$30/mo** free compute credits, 3 seats, 100 containers, 10 GPU concurrency, 1 TiB/mo egress | **$15.75B valuation** (Oct 2026) |
+| **[Hugging Face Spaces](https://huggingface.co)** | The premier cloud hosting platform for interactive ML demos and AI applications built with Gradio, Streamlit, Docker, or static HTML/JS on managed CPU and GPU hardware. | **PRO tier starts at $9/mo** (Team at $20/user/mo); on-demand GPUs from ~$0.50/hr | **Free ($0/mo forever)**: Basic CPU hardware, tight ZeroGPU daily limits, 100 GB private storage, ~5 TB public storage | **~$13B valuation** (2026) |
+| **[Retool](https://retool.com)** | Developer-first internal tool and AI app hosting platform connecting SQL warehouses, vector databases, and LLM APIs to drag-and-drop React interfaces. | **Team tier starts at $10/builder/mo** + **$5/internal user/mo** (billed annually) | **Free ($0/mo forever)**: Up to **5 users**, unlimited apps, 500 workflow runs/mo, 250 AI credits/mo, 5 GB DB & file storage | **$3.2B valuation** |
+| **[Sigma Computing](https://sigmacomputing.com)** | Cloud-native spreadsheet-interface BI and data app platform allowing business and data teams to build interactive write-back workflows atop live cloud warehouses. | Enterprise contracts starting around **~$150,000/yr** (plus cloud warehouse compute) | **14-day free trial** (up to **5 users**, no permanent free tier) | **$3.0B valuation** |
+| **[Omni](https://omni.co)** | Modern cloud business intelligence and embedded data application platform combining governed semantic modeling with ad-hoc spreadsheet exploration. | Custom annual contracts; typical starting contracts **~$23,000–$28,000/yr** | **Sales-provisioned free trial** (custom duration/limits on vendor terms; no permanent free tier) | **$1.5B valuation** |
+| **[Hex](https://hex.tech)** | Collaborative analytics workspace enabling teams to build chained SQL and Python notebooks and publish them instantly as interactive, governed data web applications. | **Professional starts at $36/editor/mo** (Team at $75/editor/mo) | **Community ($0/mo forever)**: Solo use only, up to **5 published apps**, Small compute, 7-day version history, limited AI Agent | **$1.2B valuation** (Oct 2026) |
+| **[Posit Connect](https://posit.co)** | Enterprise publishing and hosting platform for R and Python data products—supporting Shiny, Streamlit, Dash, Bokeh, Quarto reports, FastAPI endpoints, and scheduled jobs. | **Connect Cloud Basic starts at $19/mo** (Enhanced $59/mo; Advanced $249/mo for 5 seats) | **Free ($0/mo forever)**: Public GitHub repos & public sharing only, "Powered by Connect Cloud" badge, ~1–4 GB RAM | **~$50M–$100M est. annual revenue** |
+| **[Plotly Dash Enterprise](https://plotly.com)** | Commercial Kubernetes-native hosting platform for scaling mission-critical Python data apps with Snapshot Engine reporting, GPU acceleration, and enterprise SSO/RBAC. | **Plotly Cloud Pro starts at $7/creator/mo** ($70/yr); Dash Enterprise is custom-quoted | **30-day free trial** for Dash Enterprise (multi-developer licenses with full enterprise features); Plotly Cloud Free tier with initial trial credits | **Tens of millions est. annual revenue** |
 
 
 
