@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1021"/>
+      <stop offset="50%" stop-color="#141b33"/>
+      <stop offset="100%" stop-color="#0d1326"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Dynamic Animated Background Orbs -->
+  <circle cx="220" cy="160" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="200;260;200" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="150;180;150" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="150" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="160;130;160" dur="8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Dynamic Animated Data Flow Lines (Background) -->
+  <g stroke="url(#accentGrad)" stroke-width="1.5" fill="none" opacity="0.25">
+    <path d="M 0 260 Q 300 210 600 250 T 1200 230">
+      <animate attributeName="d" values="M 0 260 Q 300 210 600 250 T 1200 230; M 0 245 Q 300 275 600 235 T 1200 255; M 0 260 Q 300 210 600 250 T 1200 230" dur="8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 0 70 Q 350 40 700 80 T 1200 55">
+      <animate attributeName="d" values="M 0 70 Q 350 40 700 80 T 1200 55; M 0 85 Q 350 65 700 45 T 1200 75; M 0 70 Q 350 40 700 80 T 1200 55" dur="11s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Pulsing Edge Nodes (kept away from center text) -->
+  <g fill="#38bdf8" opacity="0.6">
+    <circle cx="90" cy="70" r="4">
+      <animate attributeName="r" values="3;6;3" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1110" cy="250" r="4" fill="#c084fc">
+      <animate attributeName="r" values="3;6;3" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="130" cy="255" r="3" fill="#818cf8">
+      <animate attributeName="opacity" values="0.3;0.9;0.3" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1070" cy="65" r="3" fill="#38bdf8">
+      <animate attributeName="opacity" values="0.3;0.9;0.3" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Layer: Title, Subtitle & Accent Bar (Guaranteed on top) -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <rect x="440" y="72" width="320" height="4" rx="2" fill="url(#accentGrad)"/>
+    <text x="600" y="138" font-size="38" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+      Awesome Data &amp; AI Application Hosting
+    </text>
+    <text x="600" y="182" font-size="18" font-weight="400" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Frameworks for Interactive Data &amp; AI Apps
+    </text>
+    <text x="600" y="222" font-size="14" font-weight="600" fill="#38bdf8" letter-spacing="1.2">
+      STREAMLIT • GRADIO • MARIMO • REFLEX • MODAL • DATABRICKS • HUGGING FACE
+    </text>
+  </g>
+</svg>

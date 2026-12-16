@@ -1,46 +1,48 @@
-# Awesome-Data-AI-Application-Hosting
+![Awesome-Data-AI-Application-Hosting Banner](assets/banner.svg)
 
-## Top Data & AI Application Hosting Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Data-AI-Application-Hosting/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Data-AI-Application-Hosting/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Data-AI-Application-Hosting?style=social" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🚀 Awesome Data & AI Application Hosting
 
+## 🌐 Top Data & AI Application Hosting Ecosystem: SaaS Platforms & Open-Source Frameworks
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 
-*Focused on Interactive Data & AI App Frameworks, Self-Hosted App Runtimes, ML Demo Hosting, Reactive Python/JS Data Apps & Enterprise App Deployment Platforms*  
+*Focused on Interactive Data & AI App Frameworks, Self-Hosted App Runtimes, ML Demo Hosting, LLM Inference Serving, Reactive Python/JS Data Apps & Enterprise App Deployment Platforms*  
 
 **Last updated: December 2026**
 
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Data & AI Application Hosting**. These tools empower data scientists, AI engineers, MLOps teams, and analytics engineers to turn Python scripts, SQL queries, LLM agents, and ML models into interactive, authenticated web applications—handling container orchestration, GPU/CPU scaling, SSO/RBAC governance, and real-time UI reactivity without manual frontend boilerplate.
 
+**Keywords:** Data & AI Application Hosting, Interactive Data Apps, ML Demo Hosting, Self-Hosted AI PaaS, Python Web App Frameworks, Streamlit, Gradio, marimo, Reflex, Modal, Databricks Lakehouse Apps, Hugging Face Spaces, LLM App Hosting.
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Data & AI Application Hosting**. These tools empower data scientists, AI engineers, and analytics teams to turn Python scripts, SQL queries, LLM agents, and ML models into interactive, authenticated web applications—handling container orchestration, GPU/CPU scaling, SSO/RBAC governance, and real-time UI reactivity without manual frontend boilerplate.
+---
 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [🌟 Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-**Examples** include Databricks Lakehouse Apps, Streamlit Community Cloud, Hex, Retool, Posit Connect, Plotly Dash Enterprise, Gradio, Hugging Face Spaces, Sigma Computing, and Omni (the category leaders). 
+---
 
+## 📊 Sector Overview & Market Dynamics
 
+The global **Data & AI Application Hosting** market (spanning cloud AI/ML app platforms, managed data app runtimes, and interactive BI/analytics workspaces) is estimated at **$15B–$25B+ in annual spend** and is expanding rapidly alongside enterprise generative AI adoption. The sector is **moderately fragmented** rather than winner-take-all: hyperscale data clouds (Databricks, Snowflake) dominate governed enterprise workloads, while specialized developer platforms (Modal, Hugging Face, Retool, Hex) and open-source frameworks capture strong niches across ML demos, serverless GPU inference, and internal tools.
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for pure-Python & reactive Data/AI web app frameworks (`Streamlit`, `Gradio`, `marimo`, `Reflex`, `NiceGUI`, `Panel`, `Solara`, `Dash`, `Taipy`, `Mesop`), self-hosted multi-app hosting & PaaS platforms (`Coolify`, `Dokku`, `ShinyProxy`, `Nebari`, `Kubeflow`), LLM & agent app builders (`Chainlit`, `Dify`, `Open-WebUI`), and code-first BI & operational app platforms (`Evidence`, `Appsmith`, `ToolJet`) — ideal for ML engineers, data scientists, and platform teams building sovereign Data & AI app hosting infrastructure.
+---
 
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 | Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,156 +57,136 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Posit Connect](https://posit.co)** | Enterprise publishing and hosting platform for R and Python data products—supporting Shiny, Streamlit, Dash, Bokeh, Quarto reports, FastAPI endpoints, and scheduled jobs. | **Connect Cloud Basic starts at $19/mo** (Enhanced $59/mo; Advanced $249/mo for 5 seats) | **Free ($0/mo forever)**: Public GitHub repos & public sharing only, "Powered by Connect Cloud" badge, ~1–4 GB RAM | **~$50M–$100M est. annual revenue** |
 | **[Plotly Dash Enterprise](https://plotly.com)** | Commercial Kubernetes-native hosting platform for scaling mission-critical Python data apps with Snapshot Engine reporting, GPU acceleration, and enterprise SSO/RBAC. | **Plotly Cloud Pro starts at $7/creator/mo** ($70/yr); Dash Enterprise is custom-quoted | **30-day free trial** for Dash Enterprise (multi-developer licenses with full enterprise features); Plotly Cloud Free tier with initial trial credits | **Tens of millions est. annual revenue** |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+Sorted by GitHub star count (descending):
 
+- **[Ollama](https://github.com/ollama/ollama)** [![GitHub stars](https://img.shields.io/github/stars/ollama/ollama?style=social&color=white)](https://github.com/ollama/ollama/stargazers)  
+  Lightweight, extensible local & self-hosted LLM runtime for running and serving open-weight models behind a clean REST API.
 
+- **[Dify](https://github.com/langgenius/dify)** [![GitHub stars](https://img.shields.io/github/stars/langgenius/dify?style=social&color=white)](https://github.com/langgenius/dify/stargazers)  
+  Open-source LLM application development platform combining visual agentic workflows, RAG pipelines, model management, and hosted web app publishing.
 
-- **[Streamlit](https://github.com)**  
+- **[Open WebUI](https://github.com/open-webui/open-webui)** [![GitHub stars](https://img.shields.io/github/stars/open-webui/open-webui?style=social&color=white)](https://github.com/open-webui/open-webui/stargazers)  
+  Extensible, self-hosted AI web interface supporting Ollama, OpenAI-compatible APIs, built-in RAG, and multi-user RBAC.
 
-  The most popular open-source Python framework for rapidly building and sharing interactive data visualizations, ML interfaces, and internal AI apps with minimal code.
+- **[FastAPI](https://github.com/tiangolo/fastapi)** [![GitHub stars](https://img.shields.io/github/stars/tiangolo/fastapi?style=social&color=white)](https://github.com/tiangolo/fastapi/stargazers)  
+  High-performance async Python web framework widely used to serve ML models, inference APIs, and Data & AI application backends.
 
+- **[vLLM](https://github.com/vllm-project/vllm)** [![GitHub stars](https://img.shields.io/github/stars/vllm-project/vllm?style=social&color=white)](https://github.com/vllm-project/vllm/stargazers)  
+  High-throughput, memory-efficient LLM inference and serving engine powering production AI applications with PagedAttention.
 
+- **[Coolify](https://github.com/coollabsio/coolify)** [![GitHub stars](https://img.shields.io/github/stars/coollabsio/coolify?style=social&color=white)](https://github.com/coollabsio/coolify/stargazers)  
+  Self-hosted Heroku/Render-like PaaS platform enabling teams to deploy Git-pushed Docker, Python, and Node.js Data & AI apps onto their own cloud VMs.
 
-- **[Gradio](https://github.com)**  
+- **[Streamlit](https://github.com/streamlit/streamlit)** [![GitHub stars](https://img.shields.io/github/stars/streamlit/streamlit?style=social&color=white)](https://github.com/streamlit/streamlit/stargazers)  
+  The most popular open-source Python framework for rapidly building and sharing interactive data visualizations, ML interfaces, and internal AI apps.
 
-  Open-source Python library for building clean, customizable web UIs and REST APIs around machine learning models, multimodal pipelines, and LLM chatbots in minutes.
+- **[Ray](https://github.com/ray-project/ray)** [![GitHub stars](https://img.shields.io/github/stars/ray-project/ray?style=social&color=white)](https://github.com/ray-project/ray/stargazers)  
+  Unified distributed computing framework with Ray Serve for scaling Python ML models, LLM pipelines, and multi-node AI applications.
 
+- **[Gradio](https://github.com/gradio-app/gradio)** [![GitHub stars](https://img.shields.io/github/stars/gradio-app/gradio?style=social&color=white)](https://github.com/gradio-app/gradio/stargazers)  
+  Open-source Python library for building clean, customizable web UIs and REST APIs around machine learning models, multimodal pipelines, and LLM chatbots.
 
+- **[ToolJet](https://github.com/tooljet/ToolJet)** [![GitHub stars](https://img.shields.io/github/stars/tooljet/ToolJet?style=social&color=white)](https://github.com/tooljet/ToolJet/stargazers)  
+  Open-source low-code operational app builder for hosting SQL/API-backed internal data apps and AI workflows with granular RBAC.
 
-- **[marimo](https://github.com)**  
+- **[Appsmith](https://github.com/appsmithorg/appsmith)** [![GitHub stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
+  Open-source low-code platform (popular self-hosted alternative to Retool) for building and hosting internal data apps connected to databases and APIs.
 
-  Reactive Python notebook and web app framework stored as pure `.py` files—eliminating hidden state and serving notebooks seamlessly as production web applications.
+- **[Dokku](https://github.com/dokku/dokku)** [![GitHub stars](https://img.shields.io/github/stars/dokku/dokku?style=social&color=white)](https://github.com/dokku/dokku/stargazers)  
+  Docker-powered mini-Heroku PaaS for deploying Python, Node.js, and containerized Data & AI apps on a single server via `git push`.
 
+- **[MLflow](https://github.com/mlflow/mlflow)** [![GitHub stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
+  Open-source MLOps platform for experiment tracking, model registry, and serving ML/LLM models as production REST endpoints.
 
+- **[Reflex](https://github.com/reflex-dev/reflex)** [![GitHub stars](https://img.shields.io/github/stars/reflex-dev/reflex?style=social&color=white)](https://github.com/reflex-dev/reflex/stargazers)  
+  Full-stack open-source framework for building performant, multi-page Data & AI web apps entirely in pure Python, compiling down to React/Next.js and FastAPI.
 
-- **[Reflex](https://github.com)**  
-
-  Full-stack open-source framework for building performant, multi-page Data & AI web apps entirely in pure Python, compiling down to a React/Next.js frontend and FastAPI backend.
-
-
-
-- **[NiceGUI](https://github.com)**  
-
-  Python-based UI framework built on FastAPI and Quasar/Vue, engineered for interactive data dashboards, AI control panels, robotics UIs, and internal tools.
-
-
-
-- **[Plotly Dash](https://github.com)**  
-
+- **[Plotly Dash](https://github.com/plotly/dash)** [![GitHub stars](https://img.shields.io/github/stars/plotly/dash?style=social&color=white)](https://github.com/plotly/dash/stargazers)  
   Analytical web application framework for Python, R, and Julia built atop Flask, Plotly.js, and React for high-precision scientific and financial dashboards.
 
+- **[marimo](https://github.com/marimo-team/marimo)** [![GitHub stars](https://img.shields.io/github/stars/marimo-team/marimo?style=social&color=white)](https://github.com/marimo-team/marimo/stargazers)  
+  Reactive Python notebook and web app framework stored as pure `.py` files—eliminating hidden state and serving notebooks seamlessly as production web applications.
 
-
-- **[Panel (HoloViz)](https://github.com)**  
-
-  Powerful open-source Python data exploration and web app framework supporting Bokeh, Matplotlib, Plotly, Altair, and Jupyter notebook-to-app deployment.
-
-
-
-- **[Chainlit](https://github.com)**  
-
-  Open-source Python framework purpose-built for creating production-ready conversational AI, multi-step agent, and RAG web interfaces with intermediate step streaming.
-
-
-
-- **[ShinyProxy](https://github.com)**  
-
-  Enterprise-grade open-source container orchestrator for deploying R Shiny, Python Shiny, Streamlit, Dash, and Voila data apps on Docker and Kubernetes with LDAP/OIDC SSO.
-
-
-
-- **[Coolify](https://github.com)** & **[Dokku](https://github.com)**  
-
-  Self-hosted Heroku/Render-like PaaS platforms enabling teams to deploy Git-pushed Docker, Python, and Node.js Data & AI apps onto their own cloud VMs effortlessly.
-
-
-
-- **[Solara](https://github.com)**  
-
-  Pure-Python, React-style (`Reacton`) web framework scaling smoothly from interactive Jupyter notebook widgets to multi-page production data apps.
-
-
-
-- **[Taipy](https://github.com)**  
-
+- **[Taipy](https://github.com/Avaiga/taipy)** [![GitHub stars](https://img.shields.io/github/stars/Avaiga/taipy?style=social&color=white)](https://github.com/Avaiga/taipy/stargazers)  
   Open-source Python framework unifying interactive data-app GUI creation with scenario management, what-if pipeline orchestration, and versioned data nodes.
 
+- **[NiceGUI](https://github.com/zauberzeug/nicegui)** [![GitHub stars](https://img.shields.io/github/stars/zauberzeug/nicegui?style=social&color=white)](https://github.com/zauberzeug/nicegui/stargazers)  
+  Python-based UI framework built on FastAPI and Quasar/Vue, engineered for interactive data dashboards, AI control panels, robotics UIs, and internal tools.
 
+- **[Kubeflow](https://github.com/kubeflow/kubeflow)** [![GitHub stars](https://img.shields.io/github/stars/kubeflow/kubeflow?style=social&color=white)](https://github.com/kubeflow/kubeflow/stargazers)  
+  Kubernetes-native ML platform for orchestrating end-to-end machine learning pipelines, multi-user notebooks, and scalable model serving.
 
-- **[Mesop (Google)](https://github.com)**  
+- **[Chainlit](https://github.com/Chainlit/chainlit)** [![GitHub stars](https://img.shields.io/github/stars/Chainlit/chainlit?style=social&color=white)](https://github.com/Chainlit/chainlit/stargazers)  
+  Open-source Python framework purpose-built for creating production-ready conversational AI, multi-step agent, and RAG web interfaces with intermediate step streaming.
 
-  Python-based UI framework developed at Google for rapidly building AI demos, internal developer tools, and multi-turn chat apps with strongly typed components.
+- **[BentoML](https://github.com/bentoml/BentoML)** [![GitHub stars](https://img.shields.io/github/stars/bentoml/BentoML?style=social&color=white)](https://github.com/bentoml/BentoML/stargazers)  
+  Unified model serving framework for building, shipping, and scaling AI inference APIs and multi-model pipelines with adaptive batching.
 
+- **[Litestar](https://github.com/litestar-org/litestar)** [![GitHub stars](https://img.shields.io/github/stars/litestar-org/litestar?style=social&color=white)](https://github.com/litestar-org/litestar/stargazers)  
+  Powerful, high-performance async Python ASGI framework for building typed REST/WebSocket backends powering custom Data & AI frontends.
 
+- **[JupyterHub](https://github.com/jupyterhub/jupyterhub)** [![GitHub stars](https://img.shields.io/github/stars/jupyterhub/jupyterhub?style=social&color=white)](https://github.com/jupyterhub/jupyterhub/stargazers)  
+  Multi-user server for spawning, managing, and proxying multiple instances of single-user Jupyter notebook and dashboard servers.
 
-- **[Voilà](https://github.com)**  
-
-  Official Jupyter ecosystem tool turning standard `.ipynb` notebooks into standalone, secure web applications without exposing underlying source code to end users.
-
-
-
-- **[Evidence](https://github.com)**  
-
+- **[Evidence](https://github.com/evidence-dev/evidence)** [![GitHub stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
   Code-driven analytical app framework combining SQL queries and Markdown templates to build fast, reactive, Git-versioned data applications and executive reports.
 
+- **[Mesop (Google)](https://github.com/google/mesop)** [![GitHub stars](https://img.shields.io/github/stars/google/mesop?style=social&color=white)](https://github.com/google/mesop/stargazers)  
+  Python-based UI framework developed at Google for rapidly building AI demos, internal developer tools, and multi-turn chat apps with strongly typed components.
 
+- **[Voilà](https://github.com/voila-dashboards/voila)** [![GitHub stars](https://img.shields.io/github/stars/voila-dashboards/voila?style=social&color=white)](https://github.com/voila-dashboards/voila/stargazers)  
+  Official Jupyter ecosystem tool turning standard `.ipynb` notebooks into standalone, secure web applications without exposing underlying source code to end users.
 
-- **[Dify](https://github.com)** & **[Open-WebUI](https://github.com)**  
+- **[Panel (HoloViz)](https://github.com/holoviz/panel)** [![GitHub stars](https://img.shields.io/github/stars/holoviz/panel?style=social&color=white)](https://github.com/holoviz/panel/stargazers)  
+  Powerful open-source Python data exploration and web app framework supporting Bokeh, Matplotlib, Plotly, Altair, and Jupyter notebook-to-app deployment.
 
-  Self-hosted LLM application platforms allowing teams to build, publish, and host custom RAG assistants, agentic workflows, and AI web apps with built-in user auth.
+- **[R Shiny](https://github.com/rstudio/shiny)** [![GitHub stars](https://img.shields.io/github/stars/rstudio/shiny?style=social&color=white)](https://github.com/rstudio/shiny/stargazers)  
+  Reactive web application framework from Posit enabling statisticians and data scientists to build interactive analytical apps in R.
 
+- **[Solara](https://github.com/widgetti/solara)** [![GitHub stars](https://img.shields.io/github/stars/widgetti/solara?style=social&color=white)](https://github.com/widgetti/solara/stargazers)  
+  Pure-Python, React-style (`Reacton`) web framework scaling smoothly from interactive Jupyter notebook widgets to multi-page production data apps.
 
+- **[Shiny for Python](https://github.com/posit-dev/py-shiny)** [![GitHub stars](https://img.shields.io/github/stars/posit-dev/py-shiny?style=social&color=white)](https://github.com/posit-dev/py-shiny/stargazers)  
+  Reactive Python web application framework from Posit for building fast, scalable analytical dashboards and data apps.
 
-- **[Appsmith](https://github.com)** & **[ToolJet](https://github.com)**  
+- **[ShinyProxy](https://github.com/openanalytics/shinyproxy)** [![GitHub stars](https://img.shields.io/github/stars/openanalytics/shinyproxy?style=social&color=white)](https://github.com/openanalytics/shinyproxy/stargazers)  
+  Enterprise-grade open-source container orchestrator for deploying R Shiny, Python Shiny, Streamlit, Dash, and Voilà data apps on Docker and Kubernetes with LDAP/OIDC SSO.
 
-  Open-source low-code operational app builders (strong open-source alternatives to Retool) for hosting SQL/API-backed data apps with granular RBAC.
+- **[Nebari](https://github.com/nebari-dev/nebari)** [![GitHub stars](https://img.shields.io/github/stars/nebari-dev/nebari?style=social&color=white)](https://github.com/nebari-dev/nebari/stargazers)  
+  Open-source, opinionated Kubernetes data science platform integrating JupyterHub, Dask, conda-store, and Keycloak SSO.
 
+---
 
-
-- **[R Shiny & Shiny for Python](https://github.com)**  
-
-  Reactive web application frameworks from Posit enabling statisticians and data scientists to build interactive analytical apps in R or Python.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **[FastAPI](https://github.com)** and **[Litestar](https://github.com)** for high-performance async Python REST/WebSocket backends powering custom Data & AI frontends.
-
-- **[JupyterHub](https://github.com)** and **[Nebari](https://github.com)** for multi-tenant Kubernetes hosting of shared notebooks, dashboards, and `conda-store` environments.
-
-- **[Keycloak](https://github.com)** and **[OAuth2 Proxy](https://github.com)** for placing enterprise SSO (OIDC/SAML) authentication in front of self-hosted Streamlit, Gradio, or Dash apps.
-
-- **[Traefik](https://github.com)** and **[Caddy](https://github.com)** for automatic TLS/HTTPS routing and reverse-proxying across hosted Data & AI app containers.
-
-- Many community **Docker + Hugging Face Spaces Templates** for portable deployment across local GPUs and cloud clusters.
-
-
-
-**Frameworks for building custom systems**: Combine **Streamlit / Gradio / marimo / Reflex** (Data & AI app UI), **ShinyProxy / Coolify** (containerized multi-app hosting), **OAuth2 Proxy + Keycloak** (enterprise SSO/RBAC), and **FastAPI + vLLM / Ollama** (model inference backend) for a sovereign Data & AI Application Hosting platform.
-
-
-
-## How to Contribute
-
-
+## 🤝 How to Contribute
 
 1. Fork the repo.
-
 2. Add/edit entries in `README.md` (follow existing format).
-
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+4. Submit a PR with a short explanation.
 
-4. Submit PR with a short explanation.
+---
 
+## 🌟 Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Data-AI-Application-Hosting&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Data-AI-Application-Hosting&type=date&legend=top-left)
 
-Star the repo if you find it useful!
+---
 
+## 💖 Support
 
+Thank you for visiting **Awesome Data & AI Application Hosting**! 🙏 If you found this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new tools
+- 📢 **Share** it with your data science, ML, and platform engineering peers
 
-## Disclaimer
+☕ Want to support ongoing curation and open-source work? [**Buy me a coffee / Sponsor on GitHub**](https://github.com/sponsors/ishandutta2007) 💖
+
+---
+
+## ⚠️ Disclaimer
+
+This list is curated for informational purposes. Pricing, free tier limits, valuations, and star counts change over time—always verify details on the official vendor or repository pages.
