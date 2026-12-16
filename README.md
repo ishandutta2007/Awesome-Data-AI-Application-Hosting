@@ -4,7 +4,7 @@
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Data-AI-Application-Hosting/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Data-AI-Application-Hosting/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Data-AI-Application-Hosting?style=social" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Data-AI-Application-Hosting/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Data-AI-Application-Hosting?style=social" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -61,102 +61,102 @@ The global **Data & AI Application Hosting** market (spanning cloud AI/ML app pl
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[Ollama](https://github.com/ollama/ollama)** [![GitHub stars](https://img.shields.io/github/stars/ollama/ollama?style=social&color=white)](https://github.com/ollama/ollama/stargazers)  
+- **[Ollama](https://github.com/ollama/ollama)** [![GitHub_Stars](https://img.shields.io/github/stars/ollama/ollama?style=social&color=white)](https://github.com/ollama/ollama/stargazers)  
   Lightweight, extensible local & self-hosted LLM runtime for running and serving open-weight models behind a clean REST API.
 
-- **[Dify](https://github.com/langgenius/dify)** [![GitHub stars](https://img.shields.io/github/stars/langgenius/dify?style=social&color=white)](https://github.com/langgenius/dify/stargazers)  
+- **[Dify](https://github.com/langgenius/dify)** [![GitHub_Stars](https://img.shields.io/github/stars/langgenius/dify?style=social&color=white)](https://github.com/langgenius/dify/stargazers)  
   Open-source LLM application development platform combining visual agentic workflows, RAG pipelines, model management, and hosted web app publishing.
 
-- **[Open WebUI](https://github.com/open-webui/open-webui)** [![GitHub stars](https://img.shields.io/github/stars/open-webui/open-webui?style=social&color=white)](https://github.com/open-webui/open-webui/stargazers)  
+- **[Open WebUI](https://github.com/open-webui/open-webui)** [![GitHub_Stars](https://img.shields.io/github/stars/open-webui/open-webui?style=social&color=white)](https://github.com/open-webui/open-webui/stargazers)  
   Extensible, self-hosted AI web interface supporting Ollama, OpenAI-compatible APIs, built-in RAG, and multi-user RBAC.
 
-- **[FastAPI](https://github.com/tiangolo/fastapi)** [![GitHub stars](https://img.shields.io/github/stars/tiangolo/fastapi?style=social&color=white)](https://github.com/tiangolo/fastapi/stargazers)  
+- **[FastAPI](https://github.com/tiangolo/fastapi)** [![GitHub_Stars](https://img.shields.io/github/stars/tiangolo/fastapi?style=social&color=white)](https://github.com/tiangolo/fastapi/stargazers)  
   High-performance async Python web framework widely used to serve ML models, inference APIs, and Data & AI application backends.
 
-- **[vLLM](https://github.com/vllm-project/vllm)** [![GitHub stars](https://img.shields.io/github/stars/vllm-project/vllm?style=social&color=white)](https://github.com/vllm-project/vllm/stargazers)  
+- **[vLLM](https://github.com/vllm-project/vllm)** [![GitHub_Stars](https://img.shields.io/github/stars/vllm-project/vllm?style=social&color=white)](https://github.com/vllm-project/vllm/stargazers)  
   High-throughput, memory-efficient LLM inference and serving engine powering production AI applications with PagedAttention.
 
-- **[Coolify](https://github.com/coollabsio/coolify)** [![GitHub stars](https://img.shields.io/github/stars/coollabsio/coolify?style=social&color=white)](https://github.com/coollabsio/coolify/stargazers)  
+- **[Coolify](https://github.com/coollabsio/coolify)** [![GitHub_Stars](https://img.shields.io/github/stars/coollabsio/coolify?style=social&color=white)](https://github.com/coollabsio/coolify/stargazers)  
   Self-hosted Heroku/Render-like PaaS platform enabling teams to deploy Git-pushed Docker, Python, and Node.js Data & AI apps onto their own cloud VMs.
 
-- **[Streamlit](https://github.com/streamlit/streamlit)** [![GitHub stars](https://img.shields.io/github/stars/streamlit/streamlit?style=social&color=white)](https://github.com/streamlit/streamlit/stargazers)  
+- **[Streamlit](https://github.com/streamlit/streamlit)** [![GitHub_Stars](https://img.shields.io/github/stars/streamlit/streamlit?style=social&color=white)](https://github.com/streamlit/streamlit/stargazers)  
   The most popular open-source Python framework for rapidly building and sharing interactive data visualizations, ML interfaces, and internal AI apps.
 
-- **[Ray](https://github.com/ray-project/ray)** [![GitHub stars](https://img.shields.io/github/stars/ray-project/ray?style=social&color=white)](https://github.com/ray-project/ray/stargazers)  
+- **[Ray](https://github.com/ray-project/ray)** [![GitHub_Stars](https://img.shields.io/github/stars/ray-project/ray?style=social&color=white)](https://github.com/ray-project/ray/stargazers)  
   Unified distributed computing framework with Ray Serve for scaling Python ML models, LLM pipelines, and multi-node AI applications.
 
-- **[Gradio](https://github.com/gradio-app/gradio)** [![GitHub stars](https://img.shields.io/github/stars/gradio-app/gradio?style=social&color=white)](https://github.com/gradio-app/gradio/stargazers)  
+- **[Gradio](https://github.com/gradio-app/gradio)** [![GitHub_Stars](https://img.shields.io/github/stars/gradio-app/gradio?style=social&color=white)](https://github.com/gradio-app/gradio/stargazers)  
   Open-source Python library for building clean, customizable web UIs and REST APIs around machine learning models, multimodal pipelines, and LLM chatbots.
 
-- **[ToolJet](https://github.com/tooljet/ToolJet)** [![GitHub stars](https://img.shields.io/github/stars/tooljet/ToolJet?style=social&color=white)](https://github.com/tooljet/ToolJet/stargazers)  
+- **[ToolJet](https://github.com/tooljet/ToolJet)** [![GitHub_Stars](https://img.shields.io/github/stars/tooljet/ToolJet?style=social&color=white)](https://github.com/tooljet/ToolJet/stargazers)  
   Open-source low-code operational app builder for hosting SQL/API-backed internal data apps and AI workflows with granular RBAC.
 
-- **[Appsmith](https://github.com/appsmithorg/appsmith)** [![GitHub stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
+- **[Appsmith](https://github.com/appsmithorg/appsmith)** [![GitHub_Stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
   Open-source low-code platform (popular self-hosted alternative to Retool) for building and hosting internal data apps connected to databases and APIs.
 
-- **[Dokku](https://github.com/dokku/dokku)** [![GitHub stars](https://img.shields.io/github/stars/dokku/dokku?style=social&color=white)](https://github.com/dokku/dokku/stargazers)  
+- **[Dokku](https://github.com/dokku/dokku)** [![GitHub_Stars](https://img.shields.io/github/stars/dokku/dokku?style=social&color=white)](https://github.com/dokku/dokku/stargazers)  
   Docker-powered mini-Heroku PaaS for deploying Python, Node.js, and containerized Data & AI apps on a single server via `git push`.
 
-- **[MLflow](https://github.com/mlflow/mlflow)** [![GitHub stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
+- **[MLflow](https://github.com/mlflow/mlflow)** [![GitHub_Stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
   Open-source MLOps platform for experiment tracking, model registry, and serving ML/LLM models as production REST endpoints.
 
-- **[Reflex](https://github.com/reflex-dev/reflex)** [![GitHub stars](https://img.shields.io/github/stars/reflex-dev/reflex?style=social&color=white)](https://github.com/reflex-dev/reflex/stargazers)  
+- **[Reflex](https://github.com/reflex-dev/reflex)** [![GitHub_Stars](https://img.shields.io/github/stars/reflex-dev/reflex?style=social&color=white)](https://github.com/reflex-dev/reflex/stargazers)  
   Full-stack open-source framework for building performant, multi-page Data & AI web apps entirely in pure Python, compiling down to React/Next.js and FastAPI.
 
-- **[Plotly Dash](https://github.com/plotly/dash)** [![GitHub stars](https://img.shields.io/github/stars/plotly/dash?style=social&color=white)](https://github.com/plotly/dash/stargazers)  
+- **[Plotly Dash](https://github.com/plotly/dash)** [![GitHub_Stars](https://img.shields.io/github/stars/plotly/dash?style=social&color=white)](https://github.com/plotly/dash/stargazers)  
   Analytical web application framework for Python, R, and Julia built atop Flask, Plotly.js, and React for high-precision scientific and financial dashboards.
 
-- **[marimo](https://github.com/marimo-team/marimo)** [![GitHub stars](https://img.shields.io/github/stars/marimo-team/marimo?style=social&color=white)](https://github.com/marimo-team/marimo/stargazers)  
+- **[marimo](https://github.com/marimo-team/marimo)** [![GitHub_Stars](https://img.shields.io/github/stars/marimo-team/marimo?style=social&color=white)](https://github.com/marimo-team/marimo/stargazers)  
   Reactive Python notebook and web app framework stored as pure `.py` files—eliminating hidden state and serving notebooks seamlessly as production web applications.
 
-- **[Taipy](https://github.com/Avaiga/taipy)** [![GitHub stars](https://img.shields.io/github/stars/Avaiga/taipy?style=social&color=white)](https://github.com/Avaiga/taipy/stargazers)  
+- **[Taipy](https://github.com/Avaiga/taipy)** [![GitHub_Stars](https://img.shields.io/github/stars/Avaiga/taipy?style=social&color=white)](https://github.com/Avaiga/taipy/stargazers)  
   Open-source Python framework unifying interactive data-app GUI creation with scenario management, what-if pipeline orchestration, and versioned data nodes.
 
-- **[NiceGUI](https://github.com/zauberzeug/nicegui)** [![GitHub stars](https://img.shields.io/github/stars/zauberzeug/nicegui?style=social&color=white)](https://github.com/zauberzeug/nicegui/stargazers)  
+- **[NiceGUI](https://github.com/zauberzeug/nicegui)** [![GitHub_Stars](https://img.shields.io/github/stars/zauberzeug/nicegui?style=social&color=white)](https://github.com/zauberzeug/nicegui/stargazers)  
   Python-based UI framework built on FastAPI and Quasar/Vue, engineered for interactive data dashboards, AI control panels, robotics UIs, and internal tools.
 
-- **[Kubeflow](https://github.com/kubeflow/kubeflow)** [![GitHub stars](https://img.shields.io/github/stars/kubeflow/kubeflow?style=social&color=white)](https://github.com/kubeflow/kubeflow/stargazers)  
+- **[Kubeflow](https://github.com/kubeflow/kubeflow)** [![GitHub_Stars](https://img.shields.io/github/stars/kubeflow/kubeflow?style=social&color=white)](https://github.com/kubeflow/kubeflow/stargazers)  
   Kubernetes-native ML platform for orchestrating end-to-end machine learning pipelines, multi-user notebooks, and scalable model serving.
 
-- **[Chainlit](https://github.com/Chainlit/chainlit)** [![GitHub stars](https://img.shields.io/github/stars/Chainlit/chainlit?style=social&color=white)](https://github.com/Chainlit/chainlit/stargazers)  
+- **[Chainlit](https://github.com/Chainlit/chainlit)** [![GitHub_Stars](https://img.shields.io/github/stars/Chainlit/chainlit?style=social&color=white)](https://github.com/Chainlit/chainlit/stargazers)  
   Open-source Python framework purpose-built for creating production-ready conversational AI, multi-step agent, and RAG web interfaces with intermediate step streaming.
 
-- **[BentoML](https://github.com/bentoml/BentoML)** [![GitHub stars](https://img.shields.io/github/stars/bentoml/BentoML?style=social&color=white)](https://github.com/bentoml/BentoML/stargazers)  
+- **[BentoML](https://github.com/bentoml/BentoML)** [![GitHub_Stars](https://img.shields.io/github/stars/bentoml/BentoML?style=social&color=white)](https://github.com/bentoml/BentoML/stargazers)  
   Unified model serving framework for building, shipping, and scaling AI inference APIs and multi-model pipelines with adaptive batching.
 
-- **[Litestar](https://github.com/litestar-org/litestar)** [![GitHub stars](https://img.shields.io/github/stars/litestar-org/litestar?style=social&color=white)](https://github.com/litestar-org/litestar/stargazers)  
+- **[Litestar](https://github.com/litestar-org/litestar)** [![GitHub_Stars](https://img.shields.io/github/stars/litestar-org/litestar?style=social&color=white)](https://github.com/litestar-org/litestar/stargazers)  
   Powerful, high-performance async Python ASGI framework for building typed REST/WebSocket backends powering custom Data & AI frontends.
 
-- **[JupyterHub](https://github.com/jupyterhub/jupyterhub)** [![GitHub stars](https://img.shields.io/github/stars/jupyterhub/jupyterhub?style=social&color=white)](https://github.com/jupyterhub/jupyterhub/stargazers)  
+- **[JupyterHub](https://github.com/jupyterhub/jupyterhub)** [![GitHub_Stars](https://img.shields.io/github/stars/jupyterhub/jupyterhub?style=social&color=white)](https://github.com/jupyterhub/jupyterhub/stargazers)  
   Multi-user server for spawning, managing, and proxying multiple instances of single-user Jupyter notebook and dashboard servers.
 
-- **[Evidence](https://github.com/evidence-dev/evidence)** [![GitHub stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
+- **[Evidence](https://github.com/evidence-dev/evidence)** [![GitHub_Stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
   Code-driven analytical app framework combining SQL queries and Markdown templates to build fast, reactive, Git-versioned data applications and executive reports.
 
-- **[Mesop (Google)](https://github.com/google/mesop)** [![GitHub stars](https://img.shields.io/github/stars/google/mesop?style=social&color=white)](https://github.com/google/mesop/stargazers)  
+- **[Mesop (Google)](https://github.com/google/mesop)** [![GitHub_Stars](https://img.shields.io/github/stars/google/mesop?style=social&color=white)](https://github.com/google/mesop/stargazers)  
   Python-based UI framework developed at Google for rapidly building AI demos, internal developer tools, and multi-turn chat apps with strongly typed components.
 
-- **[Voilà](https://github.com/voila-dashboards/voila)** [![GitHub stars](https://img.shields.io/github/stars/voila-dashboards/voila?style=social&color=white)](https://github.com/voila-dashboards/voila/stargazers)  
+- **[Voilà](https://github.com/voila-dashboards/voila)** [![GitHub_Stars](https://img.shields.io/github/stars/voila-dashboards/voila?style=social&color=white)](https://github.com/voila-dashboards/voila/stargazers)  
   Official Jupyter ecosystem tool turning standard `.ipynb` notebooks into standalone, secure web applications without exposing underlying source code to end users.
 
-- **[Panel (HoloViz)](https://github.com/holoviz/panel)** [![GitHub stars](https://img.shields.io/github/stars/holoviz/panel?style=social&color=white)](https://github.com/holoviz/panel/stargazers)  
+- **[Panel (HoloViz)](https://github.com/holoviz/panel)** [![GitHub_Stars](https://img.shields.io/github/stars/holoviz/panel?style=social&color=white)](https://github.com/holoviz/panel/stargazers)  
   Powerful open-source Python data exploration and web app framework supporting Bokeh, Matplotlib, Plotly, Altair, and Jupyter notebook-to-app deployment.
 
-- **[R Shiny](https://github.com/rstudio/shiny)** [![GitHub stars](https://img.shields.io/github/stars/rstudio/shiny?style=social&color=white)](https://github.com/rstudio/shiny/stargazers)  
+- **[R Shiny](https://github.com/rstudio/shiny)** [![GitHub_Stars](https://img.shields.io/github/stars/rstudio/shiny?style=social&color=white)](https://github.com/rstudio/shiny/stargazers)  
   Reactive web application framework from Posit enabling statisticians and data scientists to build interactive analytical apps in R.
 
-- **[Solara](https://github.com/widgetti/solara)** [![GitHub stars](https://img.shields.io/github/stars/widgetti/solara?style=social&color=white)](https://github.com/widgetti/solara/stargazers)  
+- **[Solara](https://github.com/widgetti/solara)** [![GitHub_Stars](https://img.shields.io/github/stars/widgetti/solara?style=social&color=white)](https://github.com/widgetti/solara/stargazers)  
   Pure-Python, React-style (`Reacton`) web framework scaling smoothly from interactive Jupyter notebook widgets to multi-page production data apps.
 
-- **[Shiny for Python](https://github.com/posit-dev/py-shiny)** [![GitHub stars](https://img.shields.io/github/stars/posit-dev/py-shiny?style=social&color=white)](https://github.com/posit-dev/py-shiny/stargazers)  
+- **[Shiny for Python](https://github.com/posit-dev/py-shiny)** [![GitHub_Stars](https://img.shields.io/github/stars/posit-dev/py-shiny?style=social&color=white)](https://github.com/posit-dev/py-shiny/stargazers)  
   Reactive Python web application framework from Posit for building fast, scalable analytical dashboards and data apps.
 
-- **[ShinyProxy](https://github.com/openanalytics/shinyproxy)** [![GitHub stars](https://img.shields.io/github/stars/openanalytics/shinyproxy?style=social&color=white)](https://github.com/openanalytics/shinyproxy/stargazers)  
+- **[ShinyProxy](https://github.com/openanalytics/shinyproxy)** [![GitHub_Stars](https://img.shields.io/github/stars/openanalytics/shinyproxy?style=social&color=white)](https://github.com/openanalytics/shinyproxy/stargazers)  
   Enterprise-grade open-source container orchestrator for deploying R Shiny, Python Shiny, Streamlit, Dash, and Voilà data apps on Docker and Kubernetes with LDAP/OIDC SSO.
 
-- **[Nebari](https://github.com/nebari-dev/nebari)** [![GitHub stars](https://img.shields.io/github/stars/nebari-dev/nebari?style=social&color=white)](https://github.com/nebari-dev/nebari/stargazers)  
+- **[Nebari](https://github.com/nebari-dev/nebari)** [![GitHub_Stars](https://img.shields.io/github/stars/nebari-dev/nebari?style=social&color=white)](https://github.com/nebari-dev/nebari/stargazers)  
   Open-source, opinionated Kubernetes data science platform integrating JupyterHub, Dask, conda-store, and Keycloak SSO.
 
 ---
@@ -189,4 +189,4 @@ Thank you for visiting **Awesome Data & AI Application Hosting**! 🙏 If you fo
 
 ## ⚠️ Disclaimer
 
-This list is curated for informational purposes. Pricing, free tier limits, valuations, and star counts change over time—always verify details on the official vendor or repository pages.
+This list is curated for informational purposes. Pricing, free tier limits, valuations, and Stars_Counts change over time—always verify details on the official vendor or repository pages.
